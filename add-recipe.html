@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Recipe - Recipe Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🍳 Recipe Manager</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">My Recipes</a>
+                <a class="nav-link active" href="add-recipe.html">Add Recipe</a>
+                <a class="nav-link" href="browse.html">Browse</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Add New Recipe</h1>
+        <form id="recipeForm" class="mt-4">
+            <!-- Recipe Name -->
+            <div class="mb-3">
+                <label class="form-label">Recipe Name</label>
+                <input type="text" class="form-control" id="recipeName" required>
+            </div>
+
+             <!-- Image Upload -->
+            <div class="mb-3">
+                <label class="form-label">Recipe Image</label>
+                <div class="image-upload-area border rounded p-3 text-center" 
+                     id="imageUploadArea" 
+                     style="min-height: 150px; border-style: dashed !important;">
+                    <div id="imageUploadContent">
+                        <p class="text-muted">📷 Paste an image here</p>
+                        <small class="text-muted">Or click to select a file</small>
+                    </div>
+                    <img id="imagePreview" class="img-fluid d-none mt-2" style="max-height: 120px;">
+                </div>
+                <input type="file" id="imageFileInput" class="d-none" accept="image/*">
+                <input type="hidden" id="recipeImageData">
+            </div>
+
+            <!-- Ingredients -->
+            <div class="mb-3">
+                <label class="form-label">Ingredients (one per line)</label>
+                <textarea class="form-control" id="recipeIngredients" rows="5" required></textarea>
+            </div>
+            
+            <!-- Instructions -->
+            <div class="mb-3">
+                <label class="form-label">Instructions</label>
+                <textarea class="form-control" id="recipeInstructions" rows="5" required></textarea>
+            </div>
+            
+            <!-- Cooking Time -->
+            <div class="mb-3">
+                <label class="form-label">Cooking Time (minutes)</label>
+                <input type="number" class="form-control" id="cookingTime" required>
+            </div>
+            
+            <!-- Submit Button -->
+            <div class="text-center">
+                <button type="submit" class="btn btn-success btn-lg">Save Recipe</button>
+            </div>
+        </form>
+    </div>
+
+    <footer class="bg-dark text-light text-center py-3 mt-5">
+        <div class="container">
+            <p>&copy; 2023 Recipe Manager - Simple Cooking Companion</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

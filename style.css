@@ -1,0 +1,185 @@
+/* Simple styling for recipe cards */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+}
+
+.recipe-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    margin-bottom: 25px;
+    overflow: hidden;
+    background: white;
+}
+
+.recipe-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card .card-body {
+    padding: 20px;
+}
+
+.recipe-image {
+    width: 25%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.recipe-image-container {
+    width: 100%;
+    height: 0;
+    padding-bottom: 75%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+}
+
+.recipe-image-aspect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ingredient-list {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.ingredient-list li {
+    margin-bottom: 4px;
+}
+
+/* Cooking time badge */
+.cooking-time {
+    background-color: #28a745;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+.recipe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.recipe-title {
+    flex: 1;
+    margin-right: 15px;
+}
+
+.recipe-title h5 {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.recipe-content {
+    margin-top: 8px;
+}
+
+.recipe-content p {
+    margin-bottom: 10px;
+}
+
+/* Image Upload Styles */
+.image-upload-area {
+    background-color: #f8f9fa;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px dashed #dee2e6 !important;
+    border-radius: 8px;
+}
+
+.image-upload-area:hover {
+    background-color: #e9ecef;
+    border-color: #28a745 !important;
+}
+
+.image-upload-area.dragover {
+    background-color: #d4edda;
+    border-color: #28a745 !important;
+}
+
+#imagePreview {
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-height: 120px;
+    width: auto;
+}
+
+/* Form improvements */
+.form-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Button improvements */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-weight: 500;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        max-width: 95%;
+        padding: 0 15px;
+    }
+
+    .recipe-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cooking-time {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+
+    .recipe-image {
+        height: 180px;
+    }
+}
